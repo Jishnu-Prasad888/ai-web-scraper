@@ -2,7 +2,7 @@
 
 Paste a web page URL, click **Summarize**, and get a one-line TL;DR plus key points written by Google Gemini (free tier).
 
-- **Live app:** _add your deployed link here_
+- **Live app:** [_ deployed link](https://ai-web-scraper-nine-indol.vercel.app/)
 - **Stack:** React + TypeScript (Vite) frontend · FastAPI (Python) backend · BeautifulSoup scraping · Google Gemini API
 
 ![Demo: pasting a URL, the loading state, then the AI summary](docs/demo.gif)
